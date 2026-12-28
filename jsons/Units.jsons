@@ -1,5 +1,5 @@
 [	
-{
+  {
 		"name": "Zero",
 		"unitType": "Fighter",
 		"replaces": "Fighter",
@@ -16,4 +16,5 @@
 		"promotions": ["[Zero] ability"],
 		"attackSound": "machinegun"
    }
-   ]
+
+]
