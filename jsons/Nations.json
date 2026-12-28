@@ -3,7 +3,7 @@
 		"name": "Japan",
 		"leaderName": "Oda Nobunaga",
 		"adjective": ["Japanese"],
-		"startBias": ["Coast"],
+		"startBias": ["Coast","Mountain"],
 		"preferredVictoryType": "Scientific",
 		"personality": "Oda Nobunaga",
 
