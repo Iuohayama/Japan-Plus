@@ -21,7 +21,7 @@
 		"outerColor": [255, 255, 255],
 		"innerColor": [184, 0, 0],
 		"favoredReligion": "Shinto",
-		"uniqueName": "Bushido",
+		"uniqueName": "Modernization",
 		"uniques": ["No damage penalty for wounded units <for [non-[Air]] units>","[+10]% [Production] [in all cities] <starting from the [Industrial era]>","[+15]% [Science] [in all cities] <starting from the [Informational era]>"],
 		"cities": ["Kyoto","Osaka","Tokyo","Satsuma","Kagoshima","Nara","Nagoya","Izumo","Nagasaki","Yokohama",
 			"Shimonoseki","Matsuyama","Sapporo","Hakodate","Ise","Toyama","Fukushima","Suo","Bizen","Echizen",
