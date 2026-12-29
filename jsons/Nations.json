@@ -3,7 +3,7 @@
 		"name": "Japan",
 		"leaderName": "Oda Nobunaga",
 		"adjective": ["Japanese"],
-		"startBias": ["Coast","Mountain"],
+		"startBias": ["Coast","Fish","Pearls","Mountain"],
 		"preferredVictoryType": "Scientific",
 		"personality": "Oda Nobunaga",
 
@@ -22,7 +22,7 @@
 		"innerColor": [184, 0, 0],
 		"favoredReligion": "Shinto",
 		"uniqueName": "Modernization",
-		"uniques": ["No damage penalty for wounded units <for [non-[Air]] units>","[+10]% [Production] [in all cities] <starting from the [Industrial era]>","[+10]% [Science] [in all cities] <starting from the [Informational era]>","[+4 Food] from every [Fishing Boats]"],
+		"uniques": ["No damage penalty for wounded units <for [non-[Air]] units>","[+10]% [Production] [in all cities] <starting from the [Industrial era]>","[+10]% [Science] [in all cities] <starting from the [Informational era]>","[+4 Food] from every [Fishing Boats]","[+1 Culture] from every [Fishing Boats]"],
 		"cities": ["Kyoto","Osaka","Tokyo","Satsuma","Kagoshima","Nara","Nagoya","Izumo","Nagasaki","Yokohama",
 			"Shimonoseki","Matsuyama","Sapporo","Hakodate","Ise","Toyama","Fukushima","Suo","Bizen","Echizen",
 			"Izumi","Omi","Echigo","Kozuke","Sado","Kobe","Nagano","Hiroshima","Takayama","Akita","Fukuoka","Aomori",
