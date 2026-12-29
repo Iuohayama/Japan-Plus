@@ -4,17 +4,17 @@
     "production": 6,
     "food": 6,
     "gold": 7,
-    "science": 8,
+    "science": 10,
     "culture": 7,
     "happiness": 5,
     "faith": 5,
     "military": 8,
     "aggressive": 4,
-    "declareWar": 5,
+    "declareWar": 7,
     "commerce": 6,
     "diplomacy": 7,
     "loyal": 7,
-    "expansion": 8,
+    "expansion": 7,
     "denounceWillingness": 6,
     "priorities": {
       "Tradition": 10,
@@ -25,7 +25,7 @@
       "Piety": 5,
       "Rationalism": 10,
       "Freedom": 1,
-      "Autocracy": 3,
+      "Autocracy": 9,
       "Order": 9
        }
  }
